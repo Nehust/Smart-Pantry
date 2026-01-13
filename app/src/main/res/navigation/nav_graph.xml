@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/pantryListFragment">
+
+    <fragment
+        android:id="@+id/pantryListFragment"
+        android:name="com.example.smartpantry.ui.PantryListFragment"
+        android:label="My Pantry"
+        tools:layout="@layout/fragment_pantry_list">
+        <action
+            android:id="@+id/action_list_to_addScan"
+            app:destination="@id/addScanFragment" />
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/itemDetailFragment" />
+        <action
+            android:id="@+id/action_list_to_expiring"
+            app:destination="@id/expiringSoonFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addScanFragment"
+        android:name="com.example.smartpantry.ui.AddScanFragment"
+        android:label="Add Item"
+        tools:layout="@layout/fragment_add_scan" />
+
+    <fragment
+        android:id="@+id/itemDetailFragment"
+        android:name="com.example.smartpantry.ui.ItemDetailFragment"
+        android:label="Item Detail"
+        tools:layout="@layout/fragment_item_detail">
+        <argument
+            android:name="barcode"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/expiringSoonFragment"
+        android:name="com.example.smartpantry.ui.ExpiringSoonFragment"
+        android:label="Expiring Soon"
+        tools:layout="@layout/fragment_expiring_soon">
+        <action
+            android:id="@+id/action_expiring_to_detail"
+            app:destination="@id/itemDetailFragment" />
+    </fragment>
+
+</navigation>
