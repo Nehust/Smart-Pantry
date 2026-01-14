@@ -22,10 +22,14 @@
                 <!-- Search Box -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/tilSearch"
-                    style="@style/Widget.App.TextInputLayout"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Search products"
+                    app:boxCornerRadiusBottomEnd="50dp"
+                    app:boxCornerRadiusBottomStart="50dp"
+                    app:boxCornerRadiusTopEnd="50dp"
+                    app:boxCornerRadiusTopStart="50dp"
                     app:startIconDrawable="@drawable/ic_search_24">
 
                     <com.google.android.material.textfield.TextInputEditText
@@ -39,7 +43,7 @@
                 <HorizontalScrollView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="16dp"
                     android:scrollbars="none">
 
                     <com.google.android.material.chip.ChipGroup

@@ -11,12 +11,13 @@
     </data>
 
     <com.google.android.material.card.MaterialCardView
-        style="@style/Widget.App.CardView"
+        style="@style/Widget.Material3.CardView.Elevated"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="8dp"
-        android:layout_marginTop="8dp"
-        android:layout_marginEnd="8dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="6dp"
+        app:cardElevation="2dp"
+        app:shapeAppearance="?attr/shapeAppearanceMediumComponent"
         android:clickable="true"
         android:focusable="true">
 
@@ -43,9 +44,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
                 android:ellipsize="end"
-                android:maxLines="1"
+                android:maxLines="2"
                 android:text="@{item.name}"
                 android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@+id/imgProduct"
                 app:layout_constraintTop_toTopOf="@+id/imgProduct"
